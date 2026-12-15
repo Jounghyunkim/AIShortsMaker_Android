@@ -1,0 +1,17 @@
+*.iml
+.gradle
+.kotlin/
+/local.properties
+/keystore.properties
+/.idea/
+/.vscode/
+.DS_Store
+/build
+/app/build
+/captures
+.externalNativeBuild
+.cxx
+*.jks
+*.keystore
+*.apk
+/johnnystudio-listing.zip
