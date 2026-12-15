@@ -113,7 +113,7 @@ AI 리써치 단계에서 순위·고유명사·핵심 수치를 별도 필수 �
 네. 2025년 지원이 종료된 FFmpegKit 대신 공식 Android Jetpack Media3 (`1.7.1`)의 `Transformer`, `ExoPlayer`, `Effect` 파이프라인을 사용해 9:16 크롭, 이미지-투-비디오 변환, 트리밍, 배속, GPU 색감 필터, 카메라 모션, 자막 합성, 다중 오디오 믹싱을 모두 네이티브로 처리합니다.
 
 ## 관련 링크
-- [확인 필요] 공식 홈페이지 또는 GitHub 저장소 링크
+- [GitHub](https://github.com/Jounghyunkim/AIShortsMaker_Android)
 
 ## 화면
 ![AI 자동 생성 메인 화면: 시나리오 입력, 빠른 템플릿, AI 리써치 실행 버튼, 톤앤매너 및 목표 길이 설정](images/screen-1.png)
